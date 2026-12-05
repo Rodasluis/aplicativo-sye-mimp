@@ -1,3 +1,4 @@
+// Aplicativo SyE MIMP — Autor: Luis Ángel Rodas Palomino. © 2026. Todos los derechos reservados (ver LICENSE en el repositorio del autor).
 // =============================================
 // PERIODO DE REPORTE — el mismo aplicativo sirve para cualquier año
 // =============================================

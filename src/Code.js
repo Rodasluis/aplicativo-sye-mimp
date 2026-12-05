@@ -1,3 +1,4 @@
+// Aplicativo SyE MIMP — Autor: Luis Ángel Rodas Palomino. © 2026. Todos los derechos reservados (ver LICENSE en el repositorio del autor).
 // =============================================================================
 // Aplicativo SyE MIMP — servidor (Apps Script vinculado al Excel del recojo)
 // =============================================================================
