@@ -1,0 +1,9 @@
+# Configuración local de clasp (contiene el identificador del proyecto)
+.clasp.json
+.clasprc.json
+# Datos: nunca subir el Excel ni exportaciones con datos personales
+*.xlsx
+*.xls
+*.csv
+node_modules/
+.env

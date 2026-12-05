@@ -1,0 +1,40 @@
+LICENCIA DE USO — TODOS LOS DERECHOS RESERVADOS
+
+Copyright (c) 2026 Luis Ángel Rodas Palomino. Todos los derechos reservados.
+
+Obra: «Aplicativo SyE MIMP» — Sistema de Seguimiento y Evaluación de Políticas
+Nacionales del Ministerio de la Mujer y Poblaciones Vulnerables (MIMP), incluidos
+su código fuente, su interfaz, la estructura de sus hojas de datos y su
+documentación técnica (en adelante, «el software»).
+
+1. Autoría. El software es obra de Luis Ángel Rodas Palomino, a quien
+   corresponde su autoría. El historial de este repositorio deja constancia de
+   ella.
+
+2. Reserva de derechos. Salvo autorización previa y por escrito del autor,
+   queda prohibido:
+   a) usar, ejecutar o desplegar el software;
+   b) copiar, reproducir o descargar, total o parcialmente, el código fuente;
+   c) modificar, adaptar o traducir el software, o crear obras derivadas;
+   d) distribuir, publicar, sublicenciar, vender, ceder o poner el software a
+      disposición de terceros por cualquier medio;
+   e) suprimir o alterar los avisos de autoría, la nota institucional o las
+      marcas de agua que incorpora el software.
+
+3. Finalidad. Toda autorización que el autor otorgue se limita al seguimiento
+   y la evaluación de las políticas nacionales a cargo del MIMP. El software no
+   puede utilizarse para ningún otro fin.
+
+4. Acceso. El acceso a este repositorio, o a cualquier copia del software, no
+   implica licencia ni cesión de derechos. Las solicitudes de autorización se
+   dirigen al autor por medio de su cuenta de GitHub (Rodasluis).
+
+5. Terceros. El logotipo y los signos distintivos del MIMP pertenecen a su
+   titular. Las bibliotecas que el aplicativo carga desde redes de distribución
+   de contenidos (React, Babel, Bootstrap, jQuery, DataTables, Chart.js,
+   SweetAlert2, Font Awesome, JSZip y pdfmake) se rigen por sus propias
+   licencias.
+
+6. Garantía. El software se proporciona «tal cual», sin garantía de ningún
+   tipo, expresa o implícita. El autor no responde por daños derivados de su
+   uso no autorizado.
