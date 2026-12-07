@@ -6,7 +6,7 @@ Oficina General de Monitoreo, Evaluación de Políticas y Gestión Descentraliza
 Aplicativo web para que las entidades responsables registren cada año la información de los indicadores de las políticas nacionales multisectoriales a cargo del Ministerio de la Mujer y Poblaciones Vulnerables (MIMP). La OMEP revisa cada registro y lo aprueba u observa.
 
 - **Autor:** Luis Ángel Rodas Palomino
-- **Licencia:** todos los derechos reservados (ver [LICENSE](LICENSE)). Este repositorio es privado; su contenido no puede usarse, copiarse ni distribuirse sin autorización escrita del autor.
+- **Licencia:** todos los derechos reservados (ver [LICENSE](LICENSE)). El repositorio es público para su consulta; su contenido no puede usarse, copiarse ni distribuirse sin autorización escrita del autor.
 
 ## Contenido
 
